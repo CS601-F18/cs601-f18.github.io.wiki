@@ -10,7 +10,7 @@
   8/22
 </td>
 <td>
-  <span class="text-primary">First class is Wednesday</span>
+  ## First class is Wednesday
 </td>
 <td>
  Introduction
