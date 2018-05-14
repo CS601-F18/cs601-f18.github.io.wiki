@@ -1,5 +1,4 @@
-# CS 601 Schedule
-# Fall 2018
+# CS 601 Schedule - Fall 2018
 
 <table>
 <tr><td><b>Week</b></td><td><b>Topics</b></td><td><b>Code/Resources</b></td><td><b>Assignments Due</b></td></tr>
@@ -10,7 +9,7 @@
   8/22
 </td>
 <td>
-  ## First class is Wednesday
+  <b>First class is Wednesday</b>
 </td>
 <td>
  Introduction
